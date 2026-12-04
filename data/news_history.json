@@ -1,12 +1,5 @@
 {
   "pushed_news": {
-    "https://techcrunch.com/?p=3184891": "2026-11-03T22:43:38.478028",
-    "https://techcrunch.com/?p=3184896": "2026-11-03T22:43:38.478039",
-    "https://techcrunch.com/?p=3184842": "2026-11-03T22:43:38.478041",
-    "https://techcrunch.com/?p=3184774": "2026-11-03T22:43:38.478043",
-    "https://techcrunch.com/?p=3184717": "2026-11-03T22:43:38.478044",
-    "https://techcrunch.com/?p=3184638": "2026-11-03T22:43:38.478046",
-    "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/": "2026-11-03T22:43:38.478048",
     "https://www.technologyreview.com/?p=1147596": "2026-11-04T13:31:47.116389",
     "https://www.qbitai.com/?p=507586": "2026-11-04T13:31:47.116402",
     "https://www.qbitai.com/?p=507567": "2026-11-04T13:31:47.116403",
@@ -248,7 +241,10 @@
     "https://www.qbitai.com/?p=514404": "2026-12-02T09:50:38.913255",
     "https://www.qbitai.com/?p=514400": "2026-12-02T09:50:38.913267",
     "6b10919b9e50e04af7c4c374": "2026-12-03T14:12:37.211672",
-    "https://mistral.ai/news/mistral-crash-dynamics/": "2026-12-03T14:12:37.211710"
+    "https://mistral.ai/news/mistral-crash-dynamics/": "2026-12-03T14:12:37.211710",
+    "https://www.qbitai.com/?p=515018": "2026-12-04T09:24:54.412841",
+    "https://www.qbitai.com/?p=514978": "2026-12-04T09:24:54.412853",
+    "https://www.qbitai.com/?p=514926": "2026-12-04T09:24:54.412855"
   },
-  "last_check": "2026-12-03T14:12:37.212193"
+  "last_check": "2026-12-04T09:24:54.413302"
 }
