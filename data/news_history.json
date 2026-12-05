@@ -1,13 +1,5 @@
 {
   "pushed_news": {
-    "https://techcrunch.com/?p=3185656": "2026-11-05T23:03:47.841426",
-    "6aecb226aada98abfcc68c76": "2026-11-05T23:03:47.841437",
-    "https://techcrunch.com/?p=3185610": "2026-11-05T23:03:47.841439",
-    "https://techcrunch.com/?p=3185548": "2026-11-05T23:03:47.841441",
-    "https://techcrunch.com/?p=3185414": "2026-11-05T23:03:47.841442",
-    "https://techcrunch.com/?p=3185500": "2026-11-05T23:03:47.841444",
-    "https://techcrunch.com/?p=3185468": "2026-11-05T23:03:47.841446",
-    "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/": "2026-11-05T23:03:47.841448",
     "https://arstechnica.com/security/2026/11/vulnerability-allows-attackers-to-log-into-some-linux-devices-sans-password/": "2026-11-06T04:26:24.000866",
     "https://techcrunch.com/?p=3185667": "2026-11-06T13:30:01.534258",
     "https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/": "2026-11-06T22:34:35.439131",
@@ -229,7 +221,9 @@
     "https://www.qbitai.com/?p=515552": "2026-12-05T14:57:29.007868",
     "https://www.qbitai.com/?p=515539": "2026-12-05T14:57:29.007870",
     "https://www.qbitai.com/?p=515519": "2026-12-05T14:57:29.007872",
-    "https://www.qbitai.com/?p=515507": "2026-12-05T14:57:29.007873"
+    "https://www.qbitai.com/?p=515507": "2026-12-05T14:57:29.007873",
+    "https://techcrunch.com/?p=3195735": "2026-12-05T23:38:57.055436",
+    "https://techcrunch.com/?p=3195729": "2026-12-05T23:38:57.055448"
   },
-  "last_check": "2026-12-05T14:57:29.008381"
+  "last_check": "2026-12-05T23:38:57.056030"
 }
