@@ -1,11 +1,5 @@
 {
   "pushed_news": {
-    "https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/": "2026-11-06T22:34:35.439131",
-    "https://techcrunch.com/?p=3185905": "2026-11-06T22:34:35.439141",
-    "https://techcrunch.com/?p=3185929": "2026-11-06T22:34:35.439143",
-    "6aeb76b2899aefeeb033197b": "2026-11-06T22:34:35.439145",
-    "https://techcrunch.com/?post_type=tc_podcast&p=3185898": "2026-11-06T22:34:35.439146",
-    "https://techcrunch.com/?post_type=tc_video&p=3185895": "2026-11-06T22:34:35.439148",
     "https://techcrunch.com/?p=3186051": "2026-11-07T03:53:44.013929",
     "https://techcrunch.com/?p=3186034": "2026-11-07T03:53:44.013942",
     "6ae8fcff93d0a10b8d7f1f15": "2026-11-07T12:10:03.243608",
@@ -222,7 +216,8 @@
     "https://www.qbitai.com/?p=515507": "2026-12-05T14:57:29.007873",
     "https://techcrunch.com/?p=3195735": "2026-12-05T23:38:57.055436",
     "https://techcrunch.com/?p=3195729": "2026-12-05T23:38:57.055448",
-    "6b12da992ea10ac8a3c0750d": "2026-12-06T14:56:19.181402"
+    "6b12da992ea10ac8a3c0750d": "2026-12-06T14:56:19.181402",
+    "https://techcrunch.com/?p=3195787": "2026-12-06T23:46:24.589662"
   },
-  "last_check": "2026-12-06T14:56:19.181901"
+  "last_check": "2026-12-06T23:46:24.590315"
 }
