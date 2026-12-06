@@ -1,7 +1,5 @@
 {
   "pushed_news": {
-    "https://arstechnica.com/security/2026/11/vulnerability-allows-attackers-to-log-into-some-linux-devices-sans-password/": "2026-11-06T04:26:24.000866",
-    "https://techcrunch.com/?p=3185667": "2026-11-06T13:30:01.534258",
     "https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/": "2026-11-06T22:34:35.439131",
     "https://techcrunch.com/?p=3185905": "2026-11-06T22:34:35.439141",
     "https://techcrunch.com/?p=3185929": "2026-11-06T22:34:35.439143",
@@ -223,7 +221,8 @@
     "https://www.qbitai.com/?p=515519": "2026-12-05T14:57:29.007872",
     "https://www.qbitai.com/?p=515507": "2026-12-05T14:57:29.007873",
     "https://techcrunch.com/?p=3195735": "2026-12-05T23:38:57.055436",
-    "https://techcrunch.com/?p=3195729": "2026-12-05T23:38:57.055448"
+    "https://techcrunch.com/?p=3195729": "2026-12-05T23:38:57.055448",
+    "6b12da992ea10ac8a3c0750d": "2026-12-06T14:56:19.181402"
   },
-  "last_check": "2026-12-06T05:01:14.001955"
+  "last_check": "2026-12-06T14:56:19.181901"
 }
