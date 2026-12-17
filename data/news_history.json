@@ -1,13 +1,5 @@
 {
   "pushed_news": {
-    "https://techcrunch.com/?p=3189440": "2026-11-17T15:14:51.512924",
-    "https://techcrunch.com/?p=3189451": "2026-11-17T15:14:51.512934",
-    "https://techcrunch.com/?p=3189442": "2026-11-17T15:14:51.512936",
-    "https://arstechnica.com/security/2026/11/grok-bot-took-unapproved-actions-ignored-orders-to-stop-and-then-denied-it/": "2026-11-17T15:14:51.512938",
-    "https://techcrunch.com/?p=3189147": "2026-11-17T15:14:51.512939",
-    "https://www.qbitai.com/?p=510688": "2026-11-17T15:14:51.512941",
-    "6af3622682931ce68d5ff1c4": "2026-11-17T15:14:51.512943",
-    "6af70b2466909349c1be422f": "2026-11-17T15:14:51.512945",
     "https://techcrunch.com/?p=3189779": "2026-11-18T00:16:31.400109",
     "https://arstechnica.com/security/2026/11/malicious-code-delivered-through-optimizely-hits-visitors-to-hundreds-of-sites/": "2026-11-18T00:16:31.400124",
     "https://techcrunch.com/?p=3189746": "2026-11-18T00:16:31.400126",
@@ -204,7 +196,17 @@
     "https://techcrunch.com/?p=3199841": "2026-12-17T04:01:17.886896",
     "6b0edd19a9489647f7089ade": "2026-12-17T12:08:48.992877",
     "6b202fceeb28ddbf2f9a6e94": "2026-12-17T12:08:48.992890",
-    "https://www.technologyreview.com/?p=1153367": "2026-12-17T12:08:48.992892"
+    "https://www.technologyreview.com/?p=1153367": "2026-12-17T12:08:48.992892",
+    "6b22fed8c11f5d256e0d82cf": "2026-12-17T21:39:04.436554",
+    "https://techcrunch.com/?p=3200773": "2026-12-17T21:39:04.436566",
+    "https://techcrunch.com/?p=3200603": "2026-12-17T21:39:04.436567",
+    "https://huggingface.co/blog/allenai/molmo3-vllm": "2026-12-17T21:39:04.436569",
+    "6b23f11c2046b3c966f62de3": "2026-12-17T21:39:04.436571",
+    "https://techcrunch.com/?p=3200622": "2026-12-17T21:39:04.436572",
+    "6b217af4605ecd133a96b5ba": "2026-12-17T21:39:04.436573",
+    "https://techcrunch.com/?p=3200528": "2026-12-17T21:39:04.436576",
+    "https://techcrunch.com/?p=3200570": "2026-12-17T21:39:04.436578",
+    "https://techcrunch.com/?p=3200560": "2026-12-17T21:39:04.436579"
   },
-  "last_check": "2026-12-17T12:08:48.993549"
+  "last_check": "2026-12-17T21:39:04.437056"
 }
