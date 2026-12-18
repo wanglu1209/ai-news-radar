@@ -1,13 +1,5 @@
 {
   "pushed_news": {
-    "https://techcrunch.com/?p=3189779": "2026-11-18T00:16:31.400109",
-    "https://arstechnica.com/security/2026/11/malicious-code-delivered-through-optimizely-hits-visitors-to-hundreds-of-sites/": "2026-11-18T00:16:31.400124",
-    "https://techcrunch.com/?p=3189746": "2026-11-18T00:16:31.400126",
-    "https://techcrunch.com/?p=3189752": "2026-11-18T00:16:31.400128",
-    "https://techcrunch.com/?p=3189743": "2026-11-18T00:16:31.400130",
-    "https://techcrunch.com/?p=3189688": "2026-11-18T00:16:31.400132",
-    "https://techcrunch.com/?p=3189640": "2026-11-18T00:16:31.400133",
-    "https://techcrunch.com/?p=3189652": "2026-11-18T00:16:31.400136",
     "https://techcrunch.com/?p=3189441": "2026-11-18T14:51:42.493190",
     "https://techcrunch.com/?p=3188451": "2026-11-18T14:51:42.493200",
     "https://www.technologyreview.com/?p=1148816": "2026-11-18T14:51:42.493202",
@@ -206,7 +198,10 @@
     "6b217af4605ecd133a96b5ba": "2026-12-17T21:39:04.436573",
     "https://techcrunch.com/?p=3200528": "2026-12-17T21:39:04.436576",
     "https://techcrunch.com/?p=3200570": "2026-12-17T21:39:04.436578",
-    "https://techcrunch.com/?p=3200560": "2026-12-17T21:39:04.436579"
+    "https://techcrunch.com/?p=3200560": "2026-12-17T21:39:04.436579",
+    "https://techcrunch.com/?p=3200852": "2026-12-18T03:23:30.323369",
+    "https://techcrunch.com/?p=3200444": "2026-12-18T03:23:30.323382",
+    "https://techcrunch.com/?p=3200768": "2026-12-18T03:23:30.323384"
   },
-  "last_check": "2026-12-17T21:39:04.437056"
+  "last_check": "2026-12-18T03:23:30.323885"
 }
